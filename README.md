@@ -7,6 +7,7 @@
 `while True: evolve_in_silence(); stay_low_noise()`
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-kadohack12.pages.dev-4ff6d7?style=for-the-badge&logo=cloudflare&logoColor=white)](https://kadohack12.pages.dev)
+[![Blog](https://img.shields.io/badge/Blog-KadoHackLabs-ff5722?style=for-the-badge&logo=blogger&logoColor=white)](https://kadohacklabs.blogspot.com)
 [![Email](https://img.shields.io/badge/Email-tresorsorkad%40gmail.com-d98d4c?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tresorsorkad@gmail.com)
 
 </div>
@@ -48,6 +49,18 @@ Two principles guide every project · Deux principes guident chaque projet :
 | **[ParrotOS-Steam-Native](https://github.com/kadohack12/ParrotOS-Steam-Native)** | Run Steam and its ~350 32-bit dependencies on a pure 64-bit Debian/Parrot host, without `i386`. | `Shell` |
 | **[Guide Wireshark](https://github.com/kadohack12/guide-wireshark)** | Complete French guide to networking and packet analysis with Wireshark. | `Markdown` |
 | **[Certificate Personalization](https://github.com/kadohack12/Certificate-personalization)** | Certificate and attestation generator with live preview and high-resolution PDF export. | `React` `Vite` |
+
+## Blog · Le blog
+
+I publish defensive cybersecurity and local-AI guides in French on
+**[KadoHackLabs](https://kadohacklabs.blogspot.com)** — hands-on tutorials,
+OWASP practice, hardening and a full beginner roadmap.
+
+Je publie des guides de cybersécurité défensive et d'IA locale en français sur
+**[KadoHackLabs](https://kadohacklabs.blogspot.com)** — tutoriels pratiques,
+exercices OWASP, durcissement et une roadmap complète pour débuter.
+
+---
 
 ## Portfolio
 
