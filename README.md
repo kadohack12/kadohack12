@@ -11,15 +11,15 @@
 ```
 
 <a href="https://kadohack12.pages.dev">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1100&color=00FF9C&background=00000000&center=true&vCenter=true&width=780&height=50&lines=Purple+Team+%C2%B7+Reverse+%C2%B7+Forensics;Local+AI+%E2%80%94+rien+ne+quitte+la+machine;Des+writeups+qui+expliquent+le+raisonnement;while+True%3A+evolve_in_silence()" alt="Bandeau défilant : Purple Team, Reverse, Forensics, IA locale, writeups" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1100&color=00FF9C&background=00000000&center=true&vCenter=true&width=900&height=50&lines=Purple+Team+%C2%B7+Reverse+%C2%B7+Forensics;Local+AI+%E2%80%94+rien+ne+quitte+la+machine;Des+writeups+qui+expliquent+le+raisonnement;while+True%3A+evolve_in_silence()" alt="Bandeau défilant : Purple Team, Reverse, Forensics, IA locale, writeups" />
 </a>
 
 <br/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-kadohack12.pages.dev-00ff9c?style=for-the-badge&logo=cloudflare&logoColor=black&labelColor=000000)](https://kadohack12.pages.dev)
+[![Portfolio](https://img.shields.io/badge/Portfolio-00ff9c?style=for-the-badge&logo=cloudflare&logoColor=black&labelColor=000000)](https://kadohack12.pages.dev)
 [![Blog](https://img.shields.io/badge/Blog-KadoHackLabs-ff5722?style=for-the-badge&logo=blogger&logoColor=white&labelColor=000000)](https://kadohacklabs.blogspot.com)
-[![Writeups](https://img.shields.io/badge/Writeups-CTF%20en%20fran%C3%A7ais-00ff9c?style=for-the-badge&logo=markdown&logoColor=black&labelColor=000000)](https://kadohack12.github.io/everything-for-hacking/)
-[![Email](https://img.shields.io/badge/Email-tresorsorkad%40gmail.com-d98d4c?style=for-the-badge&logo=gmail&logoColor=white&labelColor=000000)](mailto:tresorsorkad@gmail.com)
+[![Writeups](https://img.shields.io/badge/Writeups-00ff9c?style=for-the-badge&logo=markdown&logoColor=black&labelColor=000000)](https://kadohack12.github.io/everything-for-hacking/)
+[![Email](https://img.shields.io/badge/Email-d98d4c?style=for-the-badge&logo=gmail&logoColor=white&labelColor=000000)](mailto:tresorsorkad@gmail.com)
 
 </div>
 
