@@ -54,7 +54,7 @@ kadohack12@porto-novo:~$ _
 ```
 <!-- CONSOLE:END -->
 
-## `./chiffres` · En chiffres
+## `./bilan` · En chiffres
 
 <!-- STATS:START -->
 | Writeups publiés | Contributeurs | Cours | Dépôts publics |
