@@ -44,11 +44,11 @@ kadohack12@porto-novo:~$ ls ~/focus
 purple-team/  reverse/  forensics/  local-llm/  automatisation/
 
 kadohack12@porto-novo:~$ ./stats --summary
-writeups publiés ....... 619
+writeups publiés ....... 620
 contributeurs .......... 13
 cours .................. 5 modules · 43 fiches
-plateformes ............ CyLab/picoCTF 521 · autres CTF 83 · Hackropole 12 · TryHackMe 3
-dépôts publics ......... 26
+plateformes ............ CyLab/picoCTF 521 · autres CTF 84 · Hackropole 12 · TryHackMe 3
+dépôts publics ......... 28
 
 kadohack12@porto-novo:~$ _
 ```
@@ -59,9 +59,9 @@ kadohack12@porto-novo:~$ _
 <!-- STATS:START -->
 | Writeups publiés | Contributeurs | Cours | Dépôts publics |
 | :---: | :---: | :---: | :---: |
-| **619** | **13** | **5 modules**<br/>**43 fiches** | **26** |
+| **620** | **13** | **5 modules**<br/>**43 fiches** | **28** |
 
-<sub>Dernière vérification : 2026-12-07 · régénéré chaque lundi par [`scripts/refresh_stats.py`](scripts/refresh_stats.py).</sub>
+<sub>Dernière vérification : 2026-12-14 · régénéré chaque lundi par [`scripts/refresh_stats.py`](scripts/refresh_stats.py).</sub>
 <!-- STATS:END -->
 
 ---
